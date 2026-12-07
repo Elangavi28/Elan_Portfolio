@@ -41,7 +41,7 @@ export function AskAiSection() {
       }
     } catch (err) {
       setResponse(
-        "Elangavi Sendurpandi is an AI Developer based in Chennai, specializing in LLMs, RAG, and Multi-Agent Systems. Contact him at imelangavi28@gmail.com."
+        "Elangavi Sendurpandi is an AI Developer based in Chennai, specializing in LLMs, RAG, and Multi-Agent Systems. Contact him at elangavisendurpandi@gmail.com."
       );
     } finally {
       setLoading(false);

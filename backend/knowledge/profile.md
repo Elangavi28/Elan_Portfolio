@@ -6,7 +6,7 @@
 - **Tagline**: "I build AI systems that are grounded, auditable and production-ready."
 - **Current Status**: Actively open to AI Developer and AI Engineer roles (Full-time & Contract).
 - **Location**: Chennai, Tamil Nadu, India. Open to relocation and remote opportunities.
-- **Email**: imelangavi28@gmail.com
+- **Email**: elangavisendurpandi@gmail.com
 - **Phone**: +91 93444 68091
 - **LinkedIn**: https://www.linkedin.com/in/elangavisendurpandi/
 - **GitHub**: https://github.com/Elangavi28

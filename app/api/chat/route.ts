@@ -37,9 +37,9 @@ export async function POST(req: NextRequest) {
     } else if (query.includes("rag") || query.includes("hallucinat")) {
       reply = "His RAG architecture emphasizes zero hallucination: Qwen3 embeddings in ChromaDB, exact line-level CV citation linking, and mandatory penalty gates that prevent unverified skill inflation.";
     } else if (query.includes("email") || query.includes("mail") || query.includes("contact") || query.includes("phone") || query.includes("number") || query.includes("linkedin") || query.includes("github")) {
-      reply = "You can reach Elangavi Sendurpandi directly via:\n\n- **Email**: imelangavi28@gmail.com\n- **Phone**: +91 93444 68091\n- **LinkedIn**: https://www.linkedin.com/in/elangavisendurpandi/\n- **GitHub**: https://github.com/Elangavi28";
+      reply = "You can reach Elangavi Sendurpandi directly via:\n\n- **Email**: elangavisendurpandi@gmail.com\n- **Phone**: +91 93444 68091\n- **LinkedIn**: https://www.linkedin.com/in/elangavisendurpandi/\n- **GitHub**: https://github.com/Elangavi28";
     } else if (query.includes("open to work") || query.includes("hire") || query.includes("job") || query.includes("role")) {
-      reply = "Yes! Elangavi is actively interviewing and open to AI Developer and AI Engineer roles, based in Chennai, Tamil Nadu, with flexibility for relocation and remote work. Reach out at imelangavi28@gmail.com.";
+      reply = "Yes! Elangavi is actively interviewing and open to AI Developer and AI Engineer roles, based in Chennai, Tamil Nadu, with flexibility for relocation and remote work. Reach out at elangavisendurpandi@gmail.com.";
     } else if (query.includes("intern") || query.includes("annular")) {
       reply = "Elangavi completed his Python Developer internship at Annular Technologies (May–Oct 2026), building RESTful FastAPI endpoints, integrating LLMs into backend services, managing PostgreSQL, and deploying to AWS EC2.";
     } else if (query.includes("oracle") || query.includes("certif")) {

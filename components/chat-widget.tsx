@@ -91,7 +91,7 @@ export function ChatWidget() {
         const updated = [...prev];
         updated[updated.length - 1] = {
           role: "assistant",
-          content: "Sorry, I had trouble reaching the AI server. Please try again or reach out directly at imelangavi28@gmail.com.",
+          content: "Sorry, I had trouble reaching the AI server. Please try again or reach out directly at elangavisendurpandi@gmail.com.",
         };
         return updated;
       });

@@ -5,7 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { siteConfig } from "@/lib/site-config";
 import { HeroGraph } from "@/components/hero-graph";
-import { ArrowDown, FileDown } from "lucide-react";
+import { ArrowDown, FileDown, Github, Linkedin } from "lucide-react";
 
 export function Hero() {
   return (
@@ -51,6 +51,28 @@ export function Hero() {
             >
               <FileDown className="w-4 h-4 text-accent-cyan" />
               Download Resume
+            </a>
+          </div>
+
+          {/* Social Links below CTA */}
+          <div className="flex items-center justify-center md:justify-start gap-3 pt-1">
+            <a
+              href={siteConfig.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="p-2.5 rounded-xl bg-surface-card hover:bg-surface-100 text-surface-300 hover:text-accent-cyan border border-surface-border hover:border-accent-cyan/50 transition-all duration-200"
+            >
+              <Linkedin className="w-5 h-5" />
+            </a>
+            <a
+              href={siteConfig.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="p-2.5 rounded-xl bg-surface-card hover:bg-surface-100 text-surface-300 hover:text-accent-violet border border-surface-border hover:border-accent-violet/50 transition-all duration-200"
+            >
+              <Github className="w-5 h-5" />
             </a>
           </div>
         </div>
