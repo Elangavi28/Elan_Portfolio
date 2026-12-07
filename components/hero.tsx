@@ -57,7 +57,7 @@ export function Hero() {
           {/* Social Links below CTA */}
           <div className="flex items-center justify-center md:justify-start gap-3 pt-1">
             <a
-              href={siteConfig.linkedin}
+              href={siteConfig.socials.linkedin}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -66,7 +66,7 @@ export function Hero() {
               <Linkedin className="w-5 h-5" />
             </a>
             <a
-              href={siteConfig.github}
+              href={siteConfig.socials.github}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
