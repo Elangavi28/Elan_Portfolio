@@ -49,28 +49,20 @@ An unconstrained LLM with generic database write access could easily execute inv
 ## Architecture Diagram
 
 <Mermaid
-  caption="Hierarchical CrewAI + FastMCP Tool Architecture"
+  caption="AI Shopping Concierge — Hierarchical CrewAI + FastMCP Architecture"
   chart={`flowchart TD
-    User["End User / Streamlit Client"] --> API["FastAPI Gateway (JWT Auth & Rate Limiting)"]
-    API --> Mgr["CrewAI Manager Routing Agent (Groq Fast Model)"]
-    
-    subgraph Specialists["5 Dedicated CrewAI Specialist Agents"]
-      Mgr --> S1["Product Search Agent"]
+    UI["Streamlit Frontend (Port 8501)<br/>Chat Assistant | Catalog Grid | Cart & Checkout | Orders"] -->|"HTTP REST + Bearer JWT"| API["FastAPI Backend (Port 8000)<br/>Auth (JWT/Bcrypt) | Session Mgmt | Background Worker Isolation"]
+    API -->|"Worker Thread"| Crew
+    subgraph Crew["CrewAI Multi-Agent Crew (Groq OSS LLM Models)"]
+      Mgr["Shopping Concierge Manager (Router & Task Delegator)"]
+      Mgr --> S1["Product Search Specialist"]
       Mgr --> S2["Recommendation Specialist"]
-      Mgr --> S3["Cart Manager Agent"]
-      Mgr --> S4["Transactional Checkout Agent"]
+      Mgr --> S3["Cart Management Specialist"]
+      Mgr --> S4["Checkout & Orders Specialist"]
       Mgr --> S5["Customer Support Specialist"]
     end
-    
-    subgraph MCPServer["FastMCP Tool Server (17 Validated Tools)"]
-      S1 --> T1["search_catalog() / filter_category()"]
-      S2 --> T2["get_similar_skus() / get_trending()"]
-      S3 --> T3["add_to_cart() / validate_cart_quantity()"]
-      S4 --> T4["reserve_stock() / process_payment_intent()"]
-      S5 --> T5["lookup_order_status() / policy_faq()"]
-    end
-    
-    MCPServer --> DB[("PostgreSQL Database (ACID Transactions & Row Locks)")]`}
+    Crew -->|"Deterministic Tool Protocol"| MCP["FastMCP Server (Port 8100)<br/>Input Validation | Inventory Checks | Discount Math | Stock Locking"]
+    MCP -->|"Async SQLAlchemy 2.0 (asyncpg)"| DB[("PostgreSQL 18 Database (Port 5432)<br/>11 Relational Tables with Foreign Keys & Row-Level Locking")]`}
 />
 
 ---
