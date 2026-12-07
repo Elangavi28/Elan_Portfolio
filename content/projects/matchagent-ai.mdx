@@ -49,24 +49,18 @@ The entire workflow executes on local hardware using Ollama (`qwen2.5:7b` for re
 The stateful LangGraph pipeline orchestrates candidate analysis through discrete, auditable nodes:
 
 <Mermaid
-  caption="MatchAgent AI 12-Node LangGraph Screening Pipeline"
+  caption="MatchAgent AI LangGraph Screening Pipeline"
   chart={`flowchart TD
-    A["Raw Resume Ingestion (PDF/DOCX)"] --> B["Deterministic Text Parser & Sanitizer"]
-    B --> C["Chunking & Qwen3 Embedding"]
-    C --> D["ChromaDB Vector Storage"]
-    D --> E["Job Requirement Decomposition"]
-    E --> F["Requirement-Specific Semantic Retrieval"]
-    F --> G["Citation Extractor & Verification Node"]
-    G --> H{"Exact CV Citation Found?"}
-    H -- "Yes" --> I["Requirement Scored & Cited"]
-    H -- "No" --> J["Requirement Marked Missing (0 pts)"]
-    I --> K["Weighted Scoring Engine"]
-    J --> K
-    K --> L{"Mandatory Skill Gate Passed?"}
-    L -- "Failed" --> M["Penalty Gate Applied (-40% ceiling)"]
-    L -- "Passed" --> N["Synthesis & Explanation Generator"]
-    M --> N
-    N --> O["React Human-in-the-Loop Audit Dashboard"]`}
+    A["Resume Upload (PDF/DOCX/TXT)"] --> B["Adversarial Sanitization"]
+    B --> C["Profile Extraction"]
+    C --> D["ChromaDB Ingestion"]
+    E["Job Description"] --> F["Requirements Classification"]
+    F --> G["Semantic Passage Retrieval"]
+    D --> G
+    G --> H["Evidence-Based Verification"]
+    H --> I["Explainable Score Calculation"]
+    I --> J["Skill Gap & Interview Question Generation"]
+    J --> K["Human Review & Override Audit"]`}
 />
 
 ---
