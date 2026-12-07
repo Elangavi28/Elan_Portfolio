@@ -50,17 +50,7 @@ The stateful LangGraph pipeline orchestrates candidate analysis through discrete
 
 <Mermaid
   caption="MatchAgent AI LangGraph Screening Pipeline"
-  chart={`flowchart TD
-    A["Resume Upload (PDF/DOCX/TXT)"] --> B["Adversarial Sanitization"]
-    B --> C["Profile Extraction"]
-    C --> D["ChromaDB Ingestion"]
-    E["Job Description"] --> F["Requirements Classification"]
-    F --> G["Semantic Passage Retrieval"]
-    D --> G
-    G --> H["Evidence-Based Verification"]
-    H --> I["Explainable Score Calculation"]
-    I --> J["Skill Gap & Interview Question Generation"]
-    J --> K["Human Review & Override Audit"]`}
+  chart="flowchart TD; A[Resume Upload - PDF/DOCX/TXT] --> B[Adversarial Sanitization]; B --> C[Profile Extraction]; C --> D[ChromaDB Ingestion]; E[Job Description] --> F[Requirements Classification]; F --> G[Semantic Passage Retrieval]; D --> G; G --> H[Evidence-Based Verification]; H --> I[Explainable Score Calculation]; I --> J[Skill Gap and Interview Question Generation]; J --> K[Human Review and Override Audit]"
 />
 
 ---
