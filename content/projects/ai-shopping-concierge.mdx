@@ -51,7 +51,7 @@ An unconstrained LLM with generic database write access could easily execute inv
 <Mermaid
   caption="AI Shopping Concierge — Hierarchical CrewAI + FastMCP Architecture"
   chart={`flowchart TD
-    UI["Streamlit Frontend (Port 8501)<br/>Chat Assistant | Catalog Grid | Cart & Checkout | Orders"] -->|"HTTP REST + Bearer JWT"| API["FastAPI Backend (Port 8000)<br/>Auth (JWT/Bcrypt) | Session Mgmt | Background Worker Isolation"]
+    UI["Streamlit Frontend (Port 8501) - Chat, Catalog, Cart, Orders"] -->|"HTTP REST + Bearer JWT"| API["FastAPI Backend (Port 8000) - JWT Auth, Sessions, Worker Isolation"]
     API -->|"Worker Thread"| Crew
     subgraph Crew["CrewAI Multi-Agent Crew (Groq OSS LLM Models)"]
       Mgr["Shopping Concierge Manager (Router & Task Delegator)"]
@@ -61,8 +61,8 @@ An unconstrained LLM with generic database write access could easily execute inv
       Mgr --> S4["Checkout & Orders Specialist"]
       Mgr --> S5["Customer Support Specialist"]
     end
-    Crew -->|"Deterministic Tool Protocol"| MCP["FastMCP Server (Port 8100)<br/>Input Validation | Inventory Checks | Discount Math | Stock Locking"]
-    MCP -->|"Async SQLAlchemy 2.0 (asyncpg)"| DB[("PostgreSQL 18 Database (Port 5432)<br/>11 Relational Tables with Foreign Keys & Row-Level Locking")]`}
+    Crew -->|"Deterministic Tool Protocol"| MCP["FastMCP Server (Port 8100) - Validation, Inventory, Stock Locking"]
+    MCP -->|"Async SQLAlchemy 2.0 (asyncpg)"| DB[("PostgreSQL 18 (Port 5432) - 11 Tables & Row-Level Locking")]`}
 />
 
 ---
