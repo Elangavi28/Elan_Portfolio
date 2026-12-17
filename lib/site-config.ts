@@ -215,8 +215,10 @@ export const siteConfig: SiteConfig = {
         "https://catalog-education.oracle.com/ords/certview/sharebadge?id=0F4FBB0E2124AFFDFB146A14A2849D8A9E0EF3287C80C489C2B551D24343B5EB",
     },
     {
-      name: "Python Full Stack Development",
-      issuer: "Q Spiders, Chennai",
+      name: "Hugging Face Agents Course",
+      issuer: "Hugging Face",
+      verifyUrl:
+        "https://us.aws.cdn.hf.co/xet-bridge-us/6800ea554845e4edbca48825/c8348f18d01df9c21f237b2988b976b311fa0c41c6f2ebed7a9abb040e59d6ef?response-content-type=image%2Fpng&response-content-disposition=inline%3B+filename*%3DUTF-8%27%272026-12-17.png%3B+filename%3D%222026-12-17.png%22%3B&X-Xet-Cas-Uid=6a3925fae1b56915bdb78177&user_id=6a3925fae1b56915bdb78177&xip=DUfa9_hqaVE&Expires=1797528229&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjgwMGVhNTU0ODQ1ZTRlZGJjYTQ4ODI1L2M4MzQ4ZjE4ZDAxZGY5YzIxZjIzN2IyOTg4Yjk3NmIzMTFmYTBjNDFjNmYyZWJlZDdhOWFiYjA0MGU1OWQ2ZWZcXD9yZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyNzIwMjYtMTItMTcucG5nJTNCK2ZpbGVuYW1lJTNEJTIyMjAyNi0xMi0xNy5wbmclMjIlM0ImWC1YZXQtQ2FzLVVpZD02YTM5MjVmYWUxYjU2OTE1YmRiNzgxNzcmdXNlcl9pZD02YTM5MjVmYWUxYjU2OTE1YmRiNzgxNzcmeGlwPURVZmE5X2hxYVZFIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJFcG9jaFRpbWUiOjE3OTc1MjgyMjl9fX1dfQ__&Signature=MEUCIQCVCW-Wn4QmqjGP7J2bhXJ9dRChNCr8VC0DVsXnc2aejgIgYC-vbIE7GNsh4nO1dzIinC6GntIfJIcXaU5oFANBPI0_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
     },
   ],
 };

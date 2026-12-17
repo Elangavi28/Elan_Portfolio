@@ -62,4 +62,4 @@ Elangavi Sendurpandi is an AI Developer who builds and ships LLM-powered applica
 ## Professional Certifications
 1. **Agentic AI Certified Foundations Associate** — Oracle
    - Verification Badge URL: https://catalog-education.oracle.com/ords/certview/sharebadge?id=0F4FBB0E2124AFFDFB146A14A2849D8A9E0EF3287C80C489C2B551D24343B5EB
-2. **Python Full Stack Development** — Q Spiders, Chennai
+2. **Hugging Face Agents Course** — Hugging Face
